@@ -1,7 +1,7 @@
 ## Easy to install
 You can upgrade your Velocity server just by dragging EnhancedVelocity plugin into your Velocity plugins folder.
 ## Feature packed
-EnhancedVelocity supports every plugin to make your server ecosystem complete like VelocityVanish, VelocityReport, SayanChat, and etc...
+EnhancedVelocity supports every plugin to make your server ecosystem complete like VelocityVanish, VelocityReport, SayanChat, etc...
 ## Quality support
 You're able to [join our Discord](https://discord.gg/VZk2XU3kFg) and get help very quickly, up to instantly.
 ## Up to date
